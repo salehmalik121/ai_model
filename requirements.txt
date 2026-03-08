@@ -1,0 +1,11 @@
+# IBM Granite TTM (Tiny Time Mixers) for BTC prediction
+# Pin transformers to match granite-tsfm (avoids PreTrainedConfig ImportError)
+transformers[torch]==4.56.0
+granite-tsfm>=0.2.0
+torch>=2.0.0,<2.9
+pandas>=2.3.3,<4
+scikit-learn>=1.0.0,<1.8
+numpy>=1.24.0,<3
+datasets>=2.14.0
+matplotlib>=3.5.0
+filelock>=3.20.3
